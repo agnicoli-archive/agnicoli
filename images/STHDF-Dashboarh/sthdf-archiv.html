@@ -464,7 +464,7 @@
         card.className = 'card';
         const hasContent = !!(d.popis || d.linka);
         card.innerHTML = `
-          ${d.obrazok ? `<img class="card-thumb" src="https://agnicoli.org/_sub/prod/images/STHDF-Dashboarh/${d.obrazok}" alt="Náhľad projektu ${escapeHtml(d.nazov)}" loading="lazy">` : ''}
+          ${d.obrazok ? `<img class="card-thumb" src="/images/STHDF-Dashboarh/${d.obrazok}" alt="Náhľad projektu ${escapeHtml(d.nazov)}" loading="lazy">` : ''}
           <div class="card-body">
             <div class="card-top">
               <span class="kod">${escapeHtml(d.kod)}</span>
@@ -472,7 +472,7 @@
             </div>
             <h3>${escapeHtml(d.nazov)}</h3>
             <p class="${d.popis ? '' : 'empty'}">${d.popis ? escapeHtml(d.popis) : 'Bez popisu.'}</p>
-            ${d.linka ? `<a class="card-link" href="https://agnicoli.org/_sub/prod/images/STHDF-Dashboarh/${escapeHtml(d.linka)}" target="_blank" rel="noopener noreferrer">Otvoriť odkaz ↗</a>` : ''}
+            ${d.linka ? `<a class="card-link" href="/images/STHDF-Dashboarh/${escapeHtml(d.linka)}" target="_blank" rel="noopener noreferrer">Otvoriť odkaz ↗</a>` : ''}
           </div>
         `;
         grid.appendChild(card);
